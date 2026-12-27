@@ -1,6 +1,15 @@
 {
- "at": "2026-12-27T12:14:26Z",
+ "at": "2026-12-27T22:53:31Z",
  "items": [
+  {
+   "section": "News",
+   "label": "New",
+   "title": "10 to 20 cm of snow due in Montreal by Tuesday evening",
+   "note": "Rain turns to snow late Monday, heaviest overnight and Tuesday morning. Some areas could get more, and roads and sidewalks could be bad.",
+   "source": "Env. Canada",
+   "url": "https://weather.gc.ca/en/location/index.html?coords=45.529,-73.562",
+   "time": "2026-12-27T20:55:00Z"
+  },
   {
    "section": "News",
    "label": "",
@@ -18,15 +27,6 @@
    "source": "ABC News AU",
    "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
    "time": "2026-12-27T00:07:02Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "Snow and ice pellets due in Montreal Monday night",
-   "note": "It could be a lot of snow, with strong winds, until Tuesday evening. The storm's track and the amounts are still uncertain.",
-   "source": "Env. Canada",
-   "url": "https://weather.gc.ca/en/location/index.html?coords=45.529,-73.562",
-   "time": "2026-12-27T07:50:00Z"
   },
   {
    "section": "AI",
