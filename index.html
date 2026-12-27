@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>News Dashboard</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="News">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101821" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#101821);--ink:light-dark(#17202B,#F1F4F8);--soft:light-dark(#5C6773,#9DAAB8);--line:light-dark(#DDE2E8,#2A3642);--lead:light-dark(#17344F,#1F4566);--mark:light-dark(#D9573B,#FFB29E);--news:light-dark(#1F5FA8,#7DB4F2);--ai:light-dark(#8A3A9B,#D79BE6);--gaming:light-dark(#2B7A48,#7CCB97);--serif:Newsreader,Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:12px}
+body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+header,main,#top>*,#msg{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding-block:18px 12px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0}
+h1{font-size:34px;line-height:1.05}
+#when{color:var(--soft);margin:0;flex:1 1 200px}
+nav{display:flex;gap:24px}
+nav a{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--ink);text-decoration:none}
+nav a span{border-bottom:3px solid var(--c);padding-bottom:2px}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+#top{background:var(--lead);color:#fff}
+#top>*{display:flex;flex-direction:column;padding-block:clamp(24px,4vw,56px);color:inherit;text-decoration:none}
+#top>*+*{border-top:1px solid #4A6782}
+#top h2{font-size:clamp(32px,5.2vw,60px);line-height:1.05;margin:10px 0 14px;max-width:20ch;text-wrap:balance}
+#top p{font-size:18px;margin:0;max-width:60ch;color:#D3DEE9}#top small{order:-1;font-size:15px;color:#D3DEE9}#top small b{color:#FFB29E}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px 40px;padding-block:32px 56px}
+section{--c:var(--news)}#ai,a[href="#ai"]{--c:var(--ai)}#gaming,a[href="#gaming"]{--c:var(--gaming)}a[href="#news"]{--c:var(--news)}
+main h2{font-size:28px;line-height:1.1;padding-bottom:10px;border-bottom:3px solid var(--c)}
+#news div{columns:2;column-gap:40px}
+.s{display:block;break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.s h3{font-size:21px;line-height:1.2;margin:0 0 6px;text-wrap:pretty}
+.s p{margin:0 0 8px;color:var(--soft)}
+small{font-size:14px;color:var(--soft)}small b{color:var(--c);margin-right:6px}
+a:hover h2,a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+#msg{padding-block:32px;font-size:18px}
+@media(max-width:1000px){main{grid-template-columns:repeat(2,minmax(0,1fr))}#news{grid-column:1/-1;margin-bottom:24px}}
+@media(max-width:600px){main{grid-template-columns:minmax(0,1fr)}#news div{columns:1}section{margin-bottom:24px}}
+</style></head><body>
+<header><h1>News Dashboard</h1><p id="when"></p><nav aria-label="Sections"><a href="#news"><span>News</span></a><a href="#ai"><span>AI</span></a><a href="#gaming"><span>Gaming</span></a></nav></header>
+<div id="top"></div><p id="msg" role="status">Loading stories…</p>
+<main hidden><section id="news"><h2>News</h2><div></div></section><section id="ai"><h2>AI</h2><div></div></section><section id="gaming"><h2>Gaming</h2><div></div></section></main>
+<script>{
+const $ = q => document.querySelector(q), esc = v => String(v ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const day = (d, o) => d.toLocaleDateString("en-CA", o);
+const age = t => {
+  const only = /^\d{4}-\d\d-\d\d$/.test(t), d = new Date(only ? t + "T12:00" : t), h = (Date.now() - d) / 36e5;
+  return isNaN(d) ? "" : only || h >= 48 ? day(d, { month: "short", day: "numeric" }) : h < 1 ? "just now" : h < 24 ? Math.floor(h) + "h ago" : "yesterday";
+};
+const story = (i, h) => {
+  const link = /^https:\/\//.test(i.url), t = age(i.time), big = h === "h2", word = big && i.label !== "Breaking" ? i.section : i.label;
+  return `<${link ? `a href="${esc(i.url)}" target="_blank" rel="noopener"` : "div"} class="${h === "h3" ? "s" : ""}"><${h}>${esc(i.title)}</${h}><p>${esc(i.note)}</p><small><b>${esc(word)}</b> ${esc(i.source)}${t ? ", " + t : ""}</small></${link ? "a" : "div"}>`;
+};
+const load = async () => {
+  try {
+    const r = await fetch("data.json", { cache: "no-store" });
+    if (!r.ok) throw r.status;
+    const { at, items } = await r.json(), d = new Date(at), old = Date.now() - d > 26 * 36e5;
+    $("#when").textContent = `${old ? "Last updated" : "Updated"} ${day(d, { weekday: "long", month: "long", day: "numeric" })}, ${d.toLocaleTimeString("en-CA", { hour: "numeric", minute: "2-digit" })}`;
+    const hot = items.filter(i => i.label === "Breaking"), lead = hot.length ? hot : items.slice(0, 1);
+    $("#top").innerHTML = lead.map(i => story(i, "h2")).join("");
+    for (const s of ["News", "AI", "Gaming"]) {
+      const list = items.filter(i => i.section === s && !lead.includes(i));
+      $(`#${s.toLowerCase()} div`).innerHTML = list.map(i => story(i, "h3")).join("") || "<p>Nothing new today.</p>";
+    }
+    $("main").hidden = false; $("#msg").hidden = true;
+  } catch { if ($("main").hidden) $("#msg").textContent = "The stories did not load. Reload the page to try again."; }
+};
+load();
+addEventListener("visibilitychange", () => document.hidden || load());
+}</script></body></html>

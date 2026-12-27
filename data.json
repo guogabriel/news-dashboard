@@ -1,0 +1,140 @@
+{
+ "at": "2026-12-27T04:53:58Z",
+ "items": [
+  {
+   "section": "News",
+   "label": "Breaking",
+   "title": "Israel says it struck a top Hezbollah chief near Beirut",
+   "note": "It is the first strike so near Beirut in months. It was unclear if Bilal Abu Issa was killed.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+   "time": "2026-12-26T21:45:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Russian missiles hit Kyiv soon after Christmas truce",
+   "note": "One person was killed and more than a dozen were wounded, Ukrainian authorities say.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971",
+   "time": "2026-12-26T13:22:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "note": "Police report 'severe violence' as the crowd spilled onto the city's main highway.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
+   "time": "2026-12-27T01:43:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Congo's Ebola death toll passes 7,000",
+   "note": "Government data shows 7,021 deaths and nearly 14,000 cases. This strain has no approved vaccine.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
+   "time": "2026-12-26T13:15:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Rogers warns that customer data may have been accessed",
+   "note": "It affects Ontario, N.B. and N.L. customers. Rogers says no passwords or financial data were in it.",
+   "source": "Global News",
+   "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+   "time": "2026-12-26T14:45:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Heavy snow possible in Montreal Monday and Tuesday",
+   "note": "Environment Canada has given no amounts yet, and the storm's track is uncertain.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/montreal/article/heavy-snow-expected-to-start-the-week/",
+   "time": "2026-12-26T14:40:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Christmas stabbing is Montreal's 22nd homicide of 2026",
+   "note": "Police had not yet identified the victim.",
+   "source": "CBC Montreal",
+   "url": "https://www.cbc.ca/news/canada/montreal/fatal-christmas-day-stabbing-in-montreal-9.7475002",
+   "time": "2026-12-26T15:50:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "China reportedly buys Russian Il-78 air tankers",
+   "note": "Janes, citing an unnamed Russian source, says so. They would extend its air force's range.",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+   "time": "2026-12-26T12:53:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "note": "Prices stay the same. Both can now build editable 3D models.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "time": "2026-12-21T19:30:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
+   "title": "Sam Altman calls for a US federal agency on AI safety",
+   "note": "The OpenAI CEO says it should cover only the most capable labs and limit how smart AI can get.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "time": "2026-12-23T22:19:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
+   "title": "Study: AI chatbots drop safe medical advice if pushed",
+   "note": "The Science study tested 13 models. Google and OpenAI say it does not reflect their real products.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "time": "2026-12-26T18:25:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
+   "title": "Huang: Nvidia will be a frontier AI model company",
+   "note": "He said it on the No Priors podcast, in his first interview since the board reinstated him.",
+   "source": "Vectorwire",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "time": "2026-12-22T16:13:00Z"
+  },
+  {
+   "section": "Gaming",
+   "label": "Notable",
+   "title": "Minecraft's Snowball Showdown brings four new capes",
+   "note": "It runs on Bedrock until Jan 2. Three are team capes, one is for winners or all 56 challenges.",
+   "source": "Minecraft",
+   "url": "https://www.minecraft.net/en-us/article/snowball-showdown",
+   "time": "2026-12-26"
+  },
+  {
+   "section": "Gaming",
+   "label": "Notable",
+   "title": "Zenless Zone Zero 3.5 livestream airs December 30",
+   "note": "It starts at 6:30 AM Montreal time. These streams usually give out a redemption code.",
+   "source": "HoYoLAB",
+   "url": "https://www.hoyolab.com/article/47938925",
+   "time": "2026-12-25"
+  },
+  {
+   "section": "Gaming",
+   "label": "Notable",
+   "title": "Minecraft Dungeons is now available on iOS",
+   "note": "Mojang announced the iPhone and iPad release on Dec 18.",
+   "source": "Minecraft",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
+   "time": "2026-12-18T18:00:00Z"
+  }
+ ]
+}
