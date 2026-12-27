@@ -21,7 +21,8 @@ public class MainActivity extends Activity {
         web.getSettings().setJavaScriptEnabled(true);
         web.setWebViewClient(new WebViewClient() {
             @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-                if (r.isForMainFrame() && !r.getUrl().toString().equals(OFFLINE)) v.loadUrl(OFFLINE);
+                String url = r.getUrl().toString();
+                if (r.isForMainFrame() && !url.equals(OFFLINE) || url.equals(News.SITE + "data.json")) v.loadUrl(OFFLINE);   // the page can still come from the cache when its stories do not load
             }
             @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
                 String url = r.getUrl().toString();

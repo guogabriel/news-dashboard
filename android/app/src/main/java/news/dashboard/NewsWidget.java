@@ -61,10 +61,8 @@ public class NewsWidget extends AppWidgetProvider {
         v.setTextViewText(R.id.lead_note, note);
         v.setViewVisibility(R.id.lead_note, wide && !note.isEmpty() ? View.VISIBLE : View.GONE);
         v.setViewVisibility(R.id.list, list ? View.VISIBLE : View.GONE);
-        if (!list) {
-            v.setViewLayoutHeight(R.id.lead, ViewGroup.LayoutParams.MATCH_PARENT, TypedValue.COMPLEX_UNIT_PX);
-            return v;
-        }
+        v.setViewLayoutHeight(R.id.lead, list ? ViewGroup.LayoutParams.WRAP_CONTENT : ViewGroup.LayoutParams.MATCH_PARENT, TypedValue.COMPLEX_UNIT_PX);   // always: the phone reuses the views of another size
+        if (!list) return v;
         RemoteViews.RemoteCollectionItems.Builder rows = new RemoteViews.RemoteCollectionItems.Builder().setViewTypeCount(1);
         for (int n = lead ? 1 : 0; n < Math.min(items.size(), 30); n++) rows.addItem(n, row(c, items.get(n), now));
         v.setRemoteAdapter(R.id.list, rows.build());
