@@ -1,0 +1,8 @@
+
+news.dashboard.NewsTest:..
+
+Time: 36.248
+
+OK (2 tests)
+
+

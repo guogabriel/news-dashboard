@@ -1,0 +1,431 @@
+--------- beginning of system
+12-27 06:58:15.427   551   585 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+--------- beginning of main
+12-27 06:58:16.067   918   918 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 06:58:16.687   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:16.688   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:17.698   551   967 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:21.679   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 06:58:21.679   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10144 package com.google.android.googlequicksearchbox isStopped false
+12-27 06:58:22.399   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:22.400   551   848 W AppWidgetServiceImpl: Failed to read state: java.io.FileNotFoundException: /data/system/users/0/appwidgets.xml: open failed: ENOENT (No such file or directory)
+12-27 06:58:22.400   551   848 V AppWidgetServiceImpl: Upgrading widget database from 0 to 1
+12-27 06:58:23.790   551   976 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:23.800   551   976 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:24.905   551   976 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:25.103   551  1536 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:25.125   551  1841 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:26.376   551  1551 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:26.377   551   966 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:26.378   551   966 I AppWidgetServiceImpl: startListening() 0
+12-27 06:58:26.378   551   966 I AppWidgetServiceImpl: startListening() 0
+12-27 06:58:26.444   551  1551 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:58:26.464   551  1551 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:58:26.587   551  1536 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:26.587   551  1551 I AppWidgetServiceImpl: startListening() 0
+12-27 06:58:26.605   551  1845 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:27.123   551   570 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:27.132   551   570 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:28.219   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.222   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:28.233   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.252   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.252   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.252   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.252   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.252   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:28.281   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.325   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.342   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.345   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:28.352   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.367   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.370   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:28.370   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:29.447   551   571 I AppWidgetServiceImpl: getAppWidgetIdsForHost() 0
+12-27 06:58:29.530   551   637 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:29.561   551   637 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:30.950   551   967 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:31.931   551   967 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:32.040   551  1883 I AppWidgetServiceImpl: setWidgetPreview() 0
+12-27 06:58:32.042   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:32.377   551  1093 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:32.396   551   976 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.397   551   971 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.416   551  2047 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:32.429   551   971 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.432   551  2048 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.461   551   967 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:32.490   551  1551 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.490   551   971 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.513   551   971 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:32.518   551  1883 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:32.519   551   971 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:33.483   551   976 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:33.563   551  1845 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:33.571   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:36.341   551  2047 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:36.363   551   570 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:36.363   551   570 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:36.776   551  1883 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:36.783   551  1845 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:37.636   551  2049 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:37.636   551  2049 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:37.636   551  2049 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:37.823   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:37.855   551   848 I AppWidgetServiceImpl: deleteWidgetsLocked() provider=Provider{ProviderId{user:0, app:10144, cmp:ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.widget.impl.OpaWidgetProvider}}} userId=-1
+12-27 06:58:37.855   551   848 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10144, cmp:ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.widget.impl.OpaWidgetProvider}}}
+12-27 06:58:37.855   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:38.166   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:38.211   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:38.211   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:38.820   551   969 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:39.094   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:39.094   551   969 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:39.150   551  1216 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:39.168   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:39.173   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:40.635   551   967 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:41.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.091   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.091   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:41.122   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:41.124   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:42.178   551  1685 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:42.267   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:42.268   551  1551 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:42.390   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 06:58:42.392   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10096 package com.google.android.documentsui isStopped false
+12-27 06:58:42.408   551   574 I AppWidgetServiceImpl: Processing of handleUserUnlocked u0 took 1 ms
+12-27 06:58:43.224   551  1883 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:44.650   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_ADDED on user 0
+12-27 06:58:44.803   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:45.021   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:45.021   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:45.052   551  2534 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:45.319   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:45.386  2845  2845 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 06:58:45.401  2845  2845 I AndroidRuntime: Using default boot image
+12-27 06:58:45.401  2845  2845 I AndroidRuntime: Leaving lock profiling enabled
+12-27 06:58:45.638  2845  2845 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-27 06:58:45.639   551   971 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:46.117   551   636 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:46.143   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:46.144   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:46.519   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_ADDED on user 0
+12-27 06:58:46.522   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 06:58:46.523   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package news.dashboard isStopped false
+12-27 06:58:46.838   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:46.869   551   637 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:46.978   551  1845 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:47.171   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:47.521   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:47.521   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:47.531   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:47.538   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:47.635   551   966 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:47.707   551  1841 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:47.802   551  1216 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:47.910   551  1543 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:47.955   551  1544 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:47.967   551   570 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:48.188   551  2048 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:48.222   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:48.575   551  1544 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:48.894   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:49.016   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:49.016   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:49.016   551   637 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:49.030   551   966 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:49.033   551  2692 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:49.140   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:49.148   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:49.183   551  2760 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:49.254   551  1216 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:49.259   551  2048 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:49.919   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:51.889   551  1841 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:58:52.214   551  1544 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:52.216   551  1544 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:52.386   551  2051 I AppWidgetServiceImpl: startListening() 0
+12-27 06:58:52.394   551  1883 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 06:58:52.394   551  1883 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{2:Host{HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}}:null}
+12-27 06:58:52.394   551  1883 I AppWidgetServiceImpl: Allocated widget id 2 for host HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 06:58:52.395   551  2749 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 06:58:52.398   551  2749 I AppWidgetServiceImpl: Bound widget 2 to provider ProviderId{user:0, app:10209, cmp:ComponentInfo{news.dashboard/news.dashboard.NewsWidget}}
+12-27 06:58:52.421   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:52.428   551   971 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 06:58:52.429   551   971 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 06:58:52.436   551   971 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 06:58:52.490   551   971 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:52.494   551   971 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:52.760   551   969 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 06:58:52.762   551   969 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{3:Host{HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}}:null}
+12-27 06:58:52.765   551   969 I AppWidgetServiceImpl: Allocated widget id 3 for host HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 06:58:52.771   551  2692 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 06:58:52.774   551  2692 I AppWidgetServiceImpl: Bound widget 3 to provider ProviderId{user:0, app:10209, cmp:ComponentInfo{news.dashboard/news.dashboard.NewsWidget}}
+12-27 06:58:52.842   551  2760 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:53.093   551  2692 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:58:53.095   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:58:53.099   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:58:53.107   551  2050 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 06:58:53.108   551  2050 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 06:58:53.147   551  2760 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:53.504   551   637 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:58:53.506   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:58:53.508   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:58:53.596   551  2047 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:58:53.598   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:58:53.598   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:58:53.664   551  2049 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:53.669   551   571 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:53.766   551  2048 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:58:53.767   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:58:53.768   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:58:54.548   551  2050 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:54.584   551  2692 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:54.584   551  2692 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:58:54.969   551   967 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:54.982   551   967 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:58:56.981   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 06:58:56.982   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10134 package com.google.android.apps.messaging isStopped false
+12-27 06:58:57.003   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 06:58:57.004   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10129 package com.google.android.apps.safetyhub isStopped false
+12-27 06:58:57.554   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:57.555   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:57.555   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:57.558   551  2545 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:57.915   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:57.915   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:57.915   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:57.933   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:57.955   551  1536 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:57.956   551  1536 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:57.959   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:57.959   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:57.961   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:58.100   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.101   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.102   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:58.105   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:58.112   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.117   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.244   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.247   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:58:58.248   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:58.252   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:58:58.438   551   969 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:58:58.463   551  2049 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:58.547   551  2049 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:58.550   551  2049 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:58.552   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:58:58.552   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:58:58.718   551  1550 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:58.722   551  1883 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:58.723   551  1093 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:59.304   551  2545 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:59.512   551  1550 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:59.528   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:59.846   551  1685 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:58:59.879   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:58:59.888   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:02.153   551  2050 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:02.154   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:02.154   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:04.905   551  2692 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:04.905   551  2692 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:04.906   551   976 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:04.906   551  2760 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:05.170   551  2692 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:05.170   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:05.171   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:06.793   551  1550 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:06.795   551  1550 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:06.795   551  2047 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:08.916   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:08.940   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:08.951   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:08.960   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:11.826   551  2047 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:11.985   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:11.985   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:15.331   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:18.041   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:18.041   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:18.041   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:18.045   551   637 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:18.071   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:18.124   551  1845 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:18.126   551   636 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:19.207   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:20.255   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:21.787   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:23.091   551  2762 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 06:59:23.170   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:23.170   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:23.170   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:23.190   551  2047 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:23.248   551  2047 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:23.251   551  2049 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:23.791   551  1845 I AppWidgetServiceImpl: startListening() 0
+12-27 06:59:24.167   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:24.168   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:24.168   551   848 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-27 06:59:25.286   551  2762 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:25.309   551  2762 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:25.312   551  2762 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-27 06:59:25.836  2845  2845 I AndroidRuntime: VM exiting with result code 0.
+12-27 06:59:25.969  3763  3763 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 06:59:26.771   551  2545 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:59:26.838   551  1841 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:59:26.852  3996  3996 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 06:59:26.893  3996  3996 I AndroidRuntime: Using default boot image
+12-27 06:59:26.894  3996  3996 I AndroidRuntime: Leaving lock profiling enabled
+12-27 06:59:27.053   551  2049 I AppWidgetServiceImpl: startListening() 0
+12-27 06:59:27.058   551  2692 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:27.066   551  2692 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:27.940  3996  3996 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-27 06:59:31.754   551  1536 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:59:32.038   551  1883 I AppWidgetServiceImpl: startListening() 0
+12-27 06:59:32.059   551  1883 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 06:59:32.059   551  1883 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{4:Host{HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}}:null}
+12-27 06:59:32.060   551  1883 I AppWidgetServiceImpl: Allocated widget id 4 for host HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 06:59:32.068   551  1883 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 06:59:32.070   551  1883 I AppWidgetServiceImpl: Bound widget 4 to provider ProviderId{user:0, app:10209, cmp:ComponentInfo{news.dashboard/news.dashboard.NewsWidget}}
+12-27 06:59:32.206   551  2049 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 06:59:32.220   551   976 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 06:59:32.239   551  2321 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:32.239   551   971 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 06:59:32.242   551   976 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:32.251   551  2049 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:32.389   551  1536 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:32.453   551   971 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 06:59:32.454   551   971 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{5:Host{HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}}:null}
+12-27 06:59:32.454   551   971 I AppWidgetServiceImpl: Allocated widget id 5 for host HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 06:59:32.469   551  1536 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 06:59:32.470   551  1536 I AppWidgetServiceImpl: Bound widget 5 to provider ProviderId{user:0, app:10209, cmp:ComponentInfo{news.dashboard/news.dashboard.NewsWidget}}
+12-27 06:59:32.489   551  1883 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:32.519   551  1536 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:32.577   551  1883 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:32.601   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:32.602   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:32.602   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:32.602   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:32.623   551  1536 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 06:59:32.628   551  1544 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 06:59:32.774   551  1883 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:32.778   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:32.778   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:32.778   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:32.778   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:33.098   551  1883 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:33.099   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:33.099   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:33.099   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:33.099   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:37.584   551  2047 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:37.585   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:37.585   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:37.585   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:37.585   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:39.435   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:39.435   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:40.634   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:41.065   551  2762 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:41.066   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:41.067   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:41.067   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:41.067   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:41.249   551  1845 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:59:41.427   551   637 I AppWidgetServiceImpl: startListening() 0
+12-27 06:59:41.452   551   637 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 06:59:41.454   551  2762 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 06:59:41.544   551   637 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 06:59:44.118   551   971 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:44.119   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:44.121   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:44.121   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:44.121   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:51.264   551   637 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 06:59:51.268   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 2
+12-27 06:59:51.271   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 3
+12-27 06:59:51.271   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 4
+12-27 06:59:51.272   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package news.dashboard with widget id: 5
+12-27 06:59:55.283   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:56.619   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:58.011   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 06:59:59.440   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 07:00:03.184   551   571 I AppWidgetServiceImpl: startListening() 0
+12-27 07:00:04.677  3996  3996 I AndroidRuntime: VM exiting with result code 0.
+12-27 07:00:06.484   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-27 07:00:10.132   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_RESTARTED on user 0
+12-27 07:00:10.132   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package news.dashboard isStopped true
+12-27 07:00:10.132   551   848 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10209, cmp:ComponentInfo{news.dashboard/news.dashboard.NewsWidget}}}
+12-27 07:00:10.132   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 2
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:586)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.updateAppWidget(IAppWidgetHost.java:207)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:2368)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:0)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:4395)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:317)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 07:00:10.144   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 3
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:586)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.updateAppWidget(IAppWidgetHost.java:207)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:2368)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:0)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:4395)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:317)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 07:00:10.144   551   848 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 07:00:10.145   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 4
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:586)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.updateAppWidget(IAppWidgetHost.java:207)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:2368)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:0)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:4395)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:317)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 07:00:10.145   551   848 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 5
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10209, hostId:7, pkg:news.dashboard}
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:586)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.updateAppWidget(IAppWidgetHost.java:207)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:2368)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyUpdateAppWidget(AppWidgetServiceImpl.java:0)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:4395)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:317)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 07:00:10.145   551   848 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 07:00:10.260   551   848 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 07:00:10.261   551   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package news.dashboard isStopped false
+12-27 07:00:11.565  4516  4579 W News    : brief
+12-27 07:00:11.574   551  2760 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 07:00:11.577   551  2760 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 07:00:11.645   551   966 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 07:00:11.721   551   966 I AppWidgetServiceImpl: updateAppWidgetProvider() 0
+12-27 07:00:12.085   551   966 I AppWidgetServiceImpl: setAppWidgetHidden() 0
