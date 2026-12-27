@@ -1,14 +1,23 @@
 {
- "at": "2026-12-27T04:53:58Z",
+ "at": "2026-12-27T05:37:32Z",
  "items": [
   {
    "section": "News",
    "label": "Breaking",
-   "title": "Israel says it struck a top Hezbollah chief near Beirut",
-   "note": "It is the first strike so near Beirut in months. It was unclear if Bilal Abu Issa was killed.",
-   "source": "CTV News",
-   "url": "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
-   "time": "2026-12-26T21:45:00Z"
+   "title": "Hezbollah confirms Israel killed its military chief",
+   "note": "Bilal Abu Issa died in a strike south of Beirut, the first so near the city in months.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+   "time": "2026-12-27T04:50:12Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Iraq on highest alert after militia threat",
+   "note": "Kataib Hezbollah told people near the US Embassy in Baghdad to move at least 250 metres away.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
+   "time": "2026-12-26T15:38:10Z"
   },
   {
    "section": "News",
@@ -22,20 +31,20 @@
   {
    "section": "News",
    "label": "Notable",
-   "title": "Pro-Netanyahu protesters clash with police in Tel Aviv",
-   "note": "Police report 'severe violence' as the crowd spilled onto the city's main highway.",
-   "source": "CBC",
-   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
-   "time": "2026-12-27T01:43:00Z"
-  },
-  {
-   "section": "News",
-   "label": "Notable",
    "title": "Congo's Ebola death toll passes 7,000",
    "note": "Government data shows 7,021 deaths and nearly 14,000 cases. This strain has no approved vaccine.",
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
    "time": "2026-12-26T13:15:00Z"
+  },
+  {
+   "section": "News",
+   "label": "Notable",
+   "title": "Boko Haram attack kills 56 soldiers in Chad",
+   "note": "Another 145 were wounded on Thursday. The president says the attackers fled to Niger.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
+   "time": "2026-12-26T10:49:05Z"
   },
   {
    "section": "News",
@@ -85,6 +94,24 @@
   {
    "section": "AI",
    "label": "Notable",
+   "title": "OpenAI seeks partners to test unreleased GPT-Ada",
+   "note": "Its Voyager program opens the model to outside teams. Early partners include AMD and Shopify.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "time": "2026-12-21T18:05:35Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
+   "title": "Huang: Nvidia will be a frontier AI model company",
+   "note": "He said it on the No Priors podcast, in his first interview since the board reinstated him.",
+   "source": "Vectorwire",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "time": "2026-12-22T16:13:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "Notable",
    "title": "Sam Altman calls for a US federal agency on AI safety",
    "note": "The OpenAI CEO says it should cover only the most capable labs and limit how smart AI can get.",
    "source": "TechCrunch",
@@ -101,15 +128,6 @@
    "time": "2026-12-26T18:25:00Z"
   },
   {
-   "section": "AI",
-   "label": "Notable",
-   "title": "Huang: Nvidia will be a frontier AI model company",
-   "note": "He said it on the No Priors podcast, in his first interview since the board reinstated him.",
-   "source": "Vectorwire",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "time": "2026-12-22T16:13:00Z"
-  },
-  {
    "section": "Gaming",
    "label": "Notable",
    "title": "Minecraft's Snowball Showdown brings four new capes",
@@ -121,20 +139,20 @@
   {
    "section": "Gaming",
    "label": "Notable",
+   "title": "Star Rail 4.8 is out with a Zenless Zone Zero crossover",
+   "note": "Players who log in during 4.8 can claim the 5-star character Astra Yao for free.",
+   "source": "HoYoLAB",
+   "url": "https://www.hoyolab.com/article/47911800",
+   "time": "2026-12-23"
+  },
+  {
+   "section": "Gaming",
+   "label": "Notable",
    "title": "Zenless Zone Zero 3.5 livestream airs December 30",
    "note": "It starts at 6:30 AM Montreal time. These streams usually give out a redemption code.",
    "source": "HoYoLAB",
    "url": "https://www.hoyolab.com/article/47938925",
    "time": "2026-12-25"
-  },
-  {
-   "section": "Gaming",
-   "label": "Notable",
-   "title": "Minecraft Dungeons is now available on iOS",
-   "note": "Mojang announced the iPhone and iPad release on Dec 18.",
-   "source": "Minecraft",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
-   "time": "2026-12-18T18:00:00Z"
   }
  ]
 }
