@@ -46,7 +46,7 @@ public class MainActivity extends Activity {
 
     @Override protected void onStart() {
         super.onStart();
-        if (!News.SITE.equals(web.getUrl())) web.loadUrl(News.SITE);   // the first start, or the last try had no connection. The page itself loads new stories each time it comes back
+        if (web.getUrl() == null || !web.getUrl().startsWith(News.SITE)) web.loadUrl(News.SITE);   // the first start, or the last try had no connection. The page itself loads new stories each time it comes back
         new Thread(() -> {
             News.refresh(getApplicationContext());
             NewsWidget.draw(getApplicationContext());

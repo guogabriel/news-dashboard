@@ -57,6 +57,7 @@ public class NewsWidget extends AppWidgetProvider {
         v.setTextViewText(R.id.lead_meta, items.isEmpty() ? "" : meta(first, now));
         v.setTextViewText(R.id.lead_title, !items.isEmpty() ? first.optString("title") : saved.length() == 0 ? "Loading stories" : "Nothing new");
         v.setTextViewTextSize(R.id.lead_title, TypedValue.COMPLEX_UNIT_SP, wide ? 22 : 17);
+        v.setInt(R.id.lead_title, "setMaxLines", list ? 3 : 5);
         v.setTextViewText(R.id.lead_note, note);
         v.setViewVisibility(R.id.lead_note, wide && !note.isEmpty() ? View.VISIBLE : View.GONE);
         v.setViewVisibility(R.id.list, list ? View.VISIBLE : View.GONE);

@@ -143,7 +143,7 @@ final class News {
     private static String plain(String v) { return Html.fromHtml(v.replaceAll("<!\\[CDATA\\[|\\]\\]>", ""), 0).toString().trim(); }
 
     private static long date(String v) {
-        try { return new SimpleDateFormat("EEE, d MMM yyyy HH:mm:ss z", Locale.US).parse(v).getTime(); } catch (ParseException e) { return 0; }
+        try { return new SimpleDateFormat("EEE, d MMM yyyy HH:mm:ss z", Locale.US).parse(v.replaceFirst(" Z$", " GMT")).getTime(); } catch (ParseException e) { return 0; }
     }
 
     private static String get(String address) throws IOException {

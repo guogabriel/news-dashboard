@@ -32,9 +32,16 @@ jobs:
           adb shell am instrument -w news.dashboard.test/androidx.test.runner.AndroidJUnitRunner | tee test.txt
           mkdir -p shots
           adb pull /sdcard/Download/. shots/ || true
+          # The same in dark mode, then the dashboard with no connection.
+          adb shell cmd uimode night yes
+          adb shell am instrument -w -e class news.dashboard.NewsTest#widgetShowsNewsAndOpensTheDashboard news.dashboard.test/androidx.test.runner.AndroidJUnitRunner | tee night.txt
+          mkdir -p night && adb pull /sdcard/Download/. night/ && for f in night/*.png; do cp "$f" "shots/night-$(basename "$f")"; done
+          adb shell svc wifi disable; adb shell svc data disable; sleep 5
+          adb shell am force-stop news.dashboard; adb shell am start -W -n news.dashboard/.MainActivity; sleep 12
+          adb exec-out screencap -p > shots/offline.png
           adb logcat -d -s News AndroidRuntime AppWidgetServiceImpl AppWidgetHostView > shots/log.txt
           cp test.txt shots/
-          grep -q '^OK (' test.txt
+          grep -q '^OK (' test.txt && grep -q '^OK (' night.txt
       # Not signed: the key is not in this repository.
       - name: Put the app and the test's pictures on the branch android-build
         if: always()
