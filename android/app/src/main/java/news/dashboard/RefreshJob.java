@@ -9,7 +9,7 @@ public class RefreshJob extends JobService {
         JobScheduler jobs = c.getSystemService(JobScheduler.class);
         ComponentName me = new ComponentName(c, RefreshJob.class);
         if (jobs.getPendingJob(1) == null) jobs.schedule(new JobInfo.Builder(1, me).setPeriodic(30 * 60_000L).setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY).setPersisted(true).build());
-        if (!News.read(c).has("picks")) jobs.schedule(new JobInfo.Builder(2, me).setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY).build());   // the first picture should not wait
+        if (!News.read(c).has("items")) jobs.schedule(new JobInfo.Builder(2, me).setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY).build());   // the first picture should not wait
     }
 
     @Override public boolean onStartJob(JobParameters p) {

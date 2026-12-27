@@ -9,7 +9,7 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import org.json.JSONObject;
 
-/** The full dashboard: the website itself, or with no connection a copy of its page with the last saved picks. */
+/** The full dashboard: the website itself, or with no connection a copy of its page with the last saved stories. */
 public class MainActivity extends Activity {
     private static final String OFFLINE = "https://news.dashboard.invalid/";   // never leaves the phone: both of its files are answered below
     private WebView web;
@@ -29,8 +29,8 @@ public class MainActivity extends Activity {
                 if (!url.startsWith(OFFLINE)) return null;
                 try {
                     if (url.equals(OFFLINE)) return new WebResourceResponse("text/html", "utf-8", getAssets().open("index.html"));
-                    JSONObject picks = News.read(MainActivity.this).optJSONObject("picks");
-                    if (url.equals(OFFLINE + "data.json") && picks != null) return new WebResourceResponse("application/json", "utf-8", new ByteArrayInputStream(picks.toString().getBytes(StandardCharsets.UTF_8)));
+                    JSONObject brief = News.read(MainActivity.this);
+                    if (url.equals(OFFLINE + "data.json") && brief.has("items")) return new WebResourceResponse("application/json", "utf-8", new ByteArrayInputStream(brief.toString().getBytes(StandardCharsets.UTF_8)));
                 } catch (IOException e) { Log.w("News", url, e); }
                 return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, new ByteArrayInputStream(new byte[0]));
             }

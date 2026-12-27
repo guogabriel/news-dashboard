@@ -19,38 +19,27 @@ public class NewsTest {
     private final Instrumentation in = InstrumentationRegistry.getInstrumentation();
     private final Context c = in.getTargetContext();
 
-    @Test public void readsFeeds() throws Exception {
-        String rss = "<rss><channel><title>x</title><item><title><![CDATA[Tom &amp; Jerry&#39;s day]]></title><link>https://a.b/1</link><pubDate>Sat, 26 Dec 2026 04:00:00 EST</pubDate></item>"
-            + "<item><title>Newer</title><link>https://a.b/2</link><pubDate>Mon, 28 Dec 2026 17:00:00 Z</pubDate></item><item><title>Hola</title><link>https://a.b/x-es</link><pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate></item><item><title>No date</title></item></channel></rss>";
-        List<JSONObject> l = News.list(News.parse(rss, "News", "CBC", 5));
-        assertEquals(2, l.size());
-        assertEquals("Newer", l.get(0).getString("title"));
-        assertEquals("Tom & Jerry's day", l.get(1).getString("title"));
-        assertEquals("2026-12-26T09:00:00Z", l.get(1).getString("time"));
-        l = News.list(News.parse("{\"data\":{\"list\":[{\"post\":{\"subject\":\"Hi\",\"post_id\":\"7\",\"created_at\":1798000000}}]}}", "Gaming", "Genshin", 3));
-        assertEquals("Genshin: Hi", l.get(0).getString("title"));
-    }
+    private static final String A = "{\"section\":\"News\",\"label\":\"Breaking\",\"title\":\"A big story with a title of about fifty letters now\",\"note\":\"This says in one or two short sentences why it matters to you, in a hundred and forty letters at the most, so three lines or so.\",\"source\":\"CBS News\",\"time\":\"2026-12-27T04:50:12Z\"}",
+        B = A.replace("Breaking", "New").replace("A big", "A new"), C = A.replace("Breaking", "").replace("News\",\"l", "AI\",\"l").replace("A big", "An AI");
 
-    @Test public void sortsStories() throws Exception {
-        long now = News.time(new JSONObject("{\"time\":\"2026-12-27T12:00:00Z\"}"));
-        JSONObject saved = new JSONObject("{\"picks\":{\"items\":[{\"section\":\"News\",\"label\":\"Notable\",\"title\":\"Heavy snow possible in Montreal Monday\",\"time\":\"2026-12-27\"},{\"section\":\"AI\",\"label\":\"Breaking\",\"title\":\"Big one\",\"time\":\"\"}]},"
-            + "\"feeds\":{\"a\":[{\"section\":\"News\",\"title\":\"Montreal braces for heavy snow Monday\",\"time\":\"2026-12-27T11:00:00Z\"},{\"section\":\"News\",\"title\":\"Fresh\",\"time\":\"2026-12-27T10:00:00Z\"},{\"section\":\"News\",\"title\":\"Too old\",\"time\":\"2026-12-20T10:00:00Z\"}]}}");
-        assertEquals("[Big one, Heavy snow possible in Montreal Monday]", titles(saved, "Top", now));
-        assertEquals("[Fresh]", titles(saved, "Latest", now));
-        assertEquals("[Heavy snow possible in Montreal Monday, Fresh]", titles(saved, "News", now));
-        assertEquals("[]", titles(new JSONObject(), "Top", now));
-    }
+    private static JSONObject brief(String at, String... items) throws JSONException { return new JSONObject("{\"at\":\"" + at + "\",\"items\":[" + String.join(",", items) + "]}"); }
 
-    private static String titles(JSONObject saved, String tab, long now) {
-        List<String> out = new ArrayList<>();
-        for (JSONObject i : News.stories(saved, tab, now)) out.add(i.optString("title"));
-        return out.toString();
+    @Test public void readsTheBrief() throws Exception {
+        List<JSONObject> l = News.stories(brief("2026-12-27T06:53:00Z", A, B, "{}", "7", C));
+        assertEquals(3, l.size());
+        assertEquals("[Breaking, New, AI]", List.of(News.word(l.get(0)), News.word(l.get(1)), News.word(l.get(2))).toString());
+        assertEquals("Nothing big in Gaming today.", News.quiet(l));
+        assertEquals("Nothing big in AI or Gaming today.", News.quiet(l.subList(0, 1)));
+        assertEquals(0, News.stories(new JSONObject()).size());
+        assertEquals(2 * News.HOUR, News.time("2026-12-27T06:53:00Z") - News.time("2026-12-27T04:53:00Z"));
+        assertEquals(0, News.time(""));
+        assertTrue(News.time("2026-12-27") > 0);
     }
 
     /** The real way: the phone's widget service sends the widget to a host, and taps go through it. */
     @Test public void widgetShowsNewsAndOpensTheDashboard() throws Exception {
         assertTrue("no news loaded", News.refresh(c));
-        assertTrue("no picks from the website", News.read(c).has("picks"));
+        assertTrue("no stories from the website", News.read(c).has("items"));
         Activity home = in.startActivitySync(new Intent(c, TestHost.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         in.getUiAutomation().adoptShellPermissionIdentity("android.permission.BIND_APPWIDGET");
         AppWidgetManager m = AppWidgetManager.getInstance(c);
@@ -62,18 +51,20 @@ public class NewsTest {
         View large = place(home, host[0], m, us, box[0], 374, 419), small = place(home, host[0], m, us, box[0], 170, 200);
         in.runOnMainSync(() -> NewsWidget.draw(c));
         SystemClock.sleep(4000);
-        shot("widget-top");
-        TextView title = large.findViewById(R.id.lead_title);
-        assertNotNull(title);
-        assertEquals(News.stories(News.read(c), "Top", System.currentTimeMillis()).get(0).getString("title"), title.getText().toString());
-        assertTrue(((ListView) large.findViewById(R.id.list)).getChildCount() > 1);
+        shot("widget-live");
+        String now = java.time.Instant.now().toString();
+        show(brief(now));
+        shot("widget-none");
+        assertEquals("Nothing big today", ((TextView) large.findViewById(R.id.lead_title)).getText().toString());
+        assertEquals(View.GONE, large.findViewById(R.id.list).getVisibility());
+        show(brief("2026-12-01T12:00:00Z"));
+        assertTrue(((TextView) large.findViewById(R.id.lead_title)).getText().toString().startsWith("No update since"));
+        show(brief(now, A, B, C));
+        shot("widget-brief");
+        assertEquals(new JSONObject(A).getString("title"), ((TextView) large.findViewById(R.id.lead_title)).getText().toString());
+        assertEquals(3, ((ListView) large.findViewById(R.id.list)).getCount());   // 2 stories and the line for Gaming
+        assertTrue(((ListView) large.findViewById(R.id.list)).getChildCount() > 0);
         assertNotNull(small.findViewById(R.id.lead_title));
-        tap(large.findViewById(R.id.tab4));
-        SystemClock.sleep(3000);
-        shot("widget-gaming");
-        assertEquals(View.GONE, large.findViewById(R.id.lead).getVisibility());
-        tap(large.findViewById(R.id.tab0));
-        SystemClock.sleep(3000);
         Instrumentation.ActivityMonitor open = in.addMonitor(MainActivity.class.getName(), null, false);
         tap(((ListView) large.findViewById(R.id.list)).getChildAt(0));
         Activity main = in.waitForMonitorWithTimeout(open, 10_000);
@@ -83,6 +74,12 @@ public class NewsTest {
         String[] url = new String[1];
         in.runOnMainSync(() -> url[0] = ((android.webkit.WebView) ((ViewGroup) main.findViewById(android.R.id.content)).getChildAt(0)).getUrl());
         assertEquals(News.SITE, url[0]);
+    }
+
+    private void show(JSONObject brief) {
+        News.write(c, brief);
+        in.runOnMainSync(() -> NewsWidget.draw(c));
+        SystemClock.sleep(3000);
     }
 
     private View place(Activity home, AppWidgetHost host, AppWidgetManager m, ComponentName us, LinearLayout box, int w, int h) {
