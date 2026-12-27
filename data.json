@@ -29,15 +29,6 @@
    "time": "2026-12-27T00:07:02Z"
   },
   {
-   "section": "AI",
-   "label": "",
-   "title": "Trump to sign a bill keeping AI chips from China",
-   "note": "It would ban sales of the most advanced chips to China, which promises countermeasures. His deadline is January 1.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "time": "2026-12-25T08:54:51Z"
-  },
-  {
    "section": "News",
    "label": "",
    "title": "Ebola deaths in Congo pass 7,000",
@@ -45,6 +36,15 @@
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
    "time": "2026-12-26T13:15:23Z"
+  },
+  {
+   "section": "AI",
+   "label": "",
+   "title": "Trump to sign a bill keeping AI chips from China",
+   "note": "It would ban sales of the most advanced chips to China, which promises countermeasures. His deadline is January 1.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "time": "2026-12-25T08:54:51Z"
   },
   {
    "section": "Gaming",

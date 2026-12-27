@@ -23,13 +23,15 @@ a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 #top>*+*{border-top:1px solid #4A6782}
 #top h2{font-size:clamp(32px,5.2vw,60px);line-height:1.05;margin:10px 0 14px;max-width:20ch;text-wrap:balance}
 #top p{font-size:18px;margin:0;max-width:60ch;color:#D3DEE9}#top small{order:-1;font-size:15px;color:#D3DEE9}#top small b{color:#FFB29E}
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px;padding-top:12px}
+main{display:grid;grid-template:auto 1fr/repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}
+section{padding-top:28px}section.news{grid-row:span 2}
+section h2{font:700 18px/1.3 "Public Sans",system-ui,sans-serif;color:var(--c);padding-bottom:8px;border-bottom:2px solid}
 .ai{--c:var(--ai)}.gaming{--c:var(--gaming)}.news{--c:var(--news)}
-.s{display:block;padding:20px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
-.s h2{font-size:24px;line-height:1.2;margin:0 0 6px;text-wrap:pretty}
-.s p{margin:0 0 8px;color:var(--soft)}
-small{font-size:14px;color:var(--soft)}small b{color:var(--c);margin-right:6px}
-a:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.s{display:block;padding:18px 0;color:inherit;text-decoration:none}.s+.s{border-top:1px solid var(--line)}
+.s h3{font-size:24px;line-height:1.2;margin:0 0 6px;text-wrap:pretty}
+.s p{margin:0 0 8px;max-width:65ch;color:var(--soft)}
+small{font-size:14px;color:var(--soft)}small b{margin-right:6px}
+a:hover :is(h2,h3){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 #msg{padding-block:24px 56px;color:var(--soft)}
 </style></head><body>
 <header><h1>News Dashboard</h1><p id="when"></p></header>
@@ -42,8 +44,8 @@ const age = t => {
   return isNaN(d) ? "" : only || h >= 48 ? day(d, { month: "short", day: "numeric" }) : h < 1 ? "just now" : h < 24 ? Math.floor(h) + "h ago" : "yesterday";
 };
 const story = (i, lead) => {
-  const link = /^https:\/\//.test(i.url), t = age(i.time), word = i.label && i.label !== "Notable" ? i.label : i.section;
-  return `<${link ? `a href="${esc(i.url)}" target="_blank" rel="noopener"` : "div"} class="${lead ? "" : "s " + esc(i.section).toLowerCase()}"><h2>${esc(i.title)}</h2><p>${esc(i.note)}</p><small><b>${esc(word)}</b> ${esc(i.source)}${t ? ", " + t : ""}</small></${link ? "a" : "div"}>`;
+  const link = /^https:\/\//.test(i.url), t = age(i.time), h = lead ? "h2" : "h3";
+  return `<${link ? `a href="${esc(i.url)}" target="_blank" rel="noopener"` : "div"} class="${lead ? "" : "s"}"><${h}>${esc(i.title)}</${h}><p>${esc(i.note)}</p><small>${lead ? `<b>${esc(i.label || i.section)}</b> ` : ""}${esc(i.source)}${t ? ", " + t : ""}</small></${link ? "a" : "div"}>`;
 };
 let shown = false;
 const load = async () => {
@@ -54,8 +56,10 @@ const load = async () => {
     $("#when").textContent = `${old ? "Last updated" : "Updated"} ${day(d, { weekday: "long", month: "long", day: "numeric" })}, ${d.toLocaleTimeString("en-CA", { hour: "numeric", minute: "2-digit" })}`;
     const hot = items.filter(i => ["Breaking", "New"].includes(i.label)), lead = hot.length ? hot : items.slice(0, 1);
     $("#top").innerHTML = lead.map(i => story(i, true)).join("");
-    $("main").innerHTML = items.filter(i => !lead.includes(i)).map(i => story(i)).join("");
-    const quiet = ["News", "AI", "Gaming"].filter(s => !items.some(i => i.section === s));
+    const topics = ["News", "AI", "Gaming"], rest = items.filter(i => !lead.includes(i)).sort((a, b) => String(b.time).localeCompare(String(a.time)));
+    $("main").innerHTML = topics.map(s => [s, rest.filter(i => i.section === s)]).filter(([, list]) => list.length)
+      .map(([s, list]) => `<section class="${s.toLowerCase()}"><h2>${s}</h2>${list.map(i => story(i)).join("")}</section>`).join("");
+    const quiet = topics.filter(s => !items.some(i => i.section === s));
     $("#msg").textContent = !items.length ? "Nothing big today." : quiet.length ? `Nothing big in ${quiet.join(" or ").replace("News", "world or local news")} today.` : "That's everything for now.";
     shown = true;
   } catch { if (!shown) $("#msg").textContent = "The stories did not load. Reload the page to try again."; }
