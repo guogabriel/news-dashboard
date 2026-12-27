@@ -4,7 +4,7 @@ on:
     paths: ["android/**", ".github/workflows/android.yml"]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write   # only for the branch android-build
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -13,19 +13,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: ./gradlew --no-daemon assembleRelease assembleDebug assembleDebugAndroidTest lintRelease
-      # Not signed: the key is not in this repository.
-      - uses: actions/upload-artifact@v7
-        with: { name: app, path: android/app/build/outputs/apk/release/ }
       - name: Test on an emulated phone
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
-          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm && sleep 2; ls -l /dev/kvm; df -h / | tail -1
           PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH
           image="system-images;android-35;google_apis;x86_64"
           yes | sdkmanager --install emulator "$image" > /dev/null
           echo no | avdmanager create avd -n phone -k "$image" -d pixel_6
           emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 3072 > emulator.log 2>&1 &
-          timeout 400 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          for i in $(seq 60); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 5; done
+          tail -40 emulator.log
+          [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
           sleep 20
           adb install -t app/build/outputs/apk/debug/app-debug.apk
           adb install -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
@@ -35,10 +34,11 @@ jobs:
           adb logcat -d -s News AndroidRuntime AppWidgetServiceImpl AppWidgetHostView > shots/log.txt
           cp test.txt shots/
           grep -q '^OK (' test.txt
-      - uses: actions/upload-artifact@v7
+      # Not signed: the key is not in this repository.
+      - name: Put the app and the test's pictures on the branch android-build
         if: always()
-        with:
-          name: test
-          path: |
-            android/shots/
-            android/app/build/reports/*.txt
+        run: |
+          mkdir -p out && cp app/build/outputs/apk/release/*.apk shots/* out/ || true
+          cd out && git init -q -b android-build && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Build of ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" android-build
