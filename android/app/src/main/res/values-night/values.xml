@@ -1,0 +1,12 @@
+<resources>
+    <color name="ground">#101821</color>
+    <color name="ink">#F1F4F8</color>
+    <color name="soft">#9DAAB8</color>
+    <color name="line">#2A3642</color>
+    <color name="lead">#1F4566</color>
+    <color name="mark">#FFB29E</color>
+    <color name="news">#7DB4F2</color>
+    <color name="ai">#D79BE6</color>
+    <color name="gaming">#7CCB97</color>
+    <bool name="light">false</bool>
+</resources>

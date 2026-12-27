@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">News</string>
+    <string name="widget_about">Top stories. Tap to open the full dashboard.</string>
+    <color name="ground">#FFFFFF</color>
+    <color name="ink">#17202B</color>
+    <color name="soft">#5C6773</color>
+    <color name="line">#DDE2E8</color>
+    <color name="lead">#17344F</color>
+    <color name="mark">#D9573B</color>
+    <color name="news">#1F5FA8</color>
+    <color name="ai">#8A3A9B</color>
+    <color name="gaming">#2B7A48</color>
+    <color name="icon_ground">#17344F</color>
+    <bool name="light">true</bool>
+    <style name="App" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:statusBarColor">@color/ground</item>
+        <item name="android:navigationBarColor">@color/ground</item>
+        <item name="android:windowLightStatusBar">@bool/light</item>
+        <item name="android:windowLightNavigationBar">@bool/light</item>
+    </style>
+</resources>

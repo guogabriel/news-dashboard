@@ -1,0 +1,44 @@
+name: Android app
+on:
+  push:
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults: { run: { working-directory: android } }
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./gradlew --no-daemon assembleRelease assembleDebug assembleDebugAndroidTest lintRelease
+      # Not signed: the key is not in this repository.
+      - uses: actions/upload-artifact@v7
+        with: { name: app, path: android/app/build/outputs/apk/release/ }
+      - name: Test on an emulated phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH
+          image="system-images;android-35;google_apis;x86_64"
+          yes | sdkmanager --install emulator "$image" > /dev/null
+          echo no | avdmanager create avd -n phone -k "$image" -d pixel_6
+          emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 3072 > emulator.log 2>&1 &
+          timeout 400 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          sleep 20
+          adb install -t app/build/outputs/apk/debug/app-debug.apk
+          adb install -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+          adb shell am instrument -w news.dashboard.test/androidx.test.runner.AndroidJUnitRunner | tee test.txt
+          mkdir -p shots
+          adb pull /sdcard/Download/. shots/ || true
+          adb logcat -d -s News AndroidRuntime AppWidgetServiceImpl AppWidgetHostView > shots/log.txt
+          cp test.txt shots/
+          grep -q '^OK (' test.txt
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: test
+          path: |
+            android/shots/
+            android/app/build/reports/*.txt

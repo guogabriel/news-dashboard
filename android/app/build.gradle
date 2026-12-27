@@ -1,0 +1,23 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "news.dashboard"
+    compileSdk 35
+    defaultConfig {
+        applicationId "news.dashboard"
+        minSdk 31
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+}
+
+dependencies {
+    androidTestImplementation "androidx.test:runner:1.6.2"
+    androidTestImplementation "androidx.test.ext:junit:1.2.1"
+}
+
+// The page for when there is no connection is the website's own.
+tasks.register("page", Copy) { from "../../index.html"; into "src/main/assets" }
+preBuild.dependsOn "page"

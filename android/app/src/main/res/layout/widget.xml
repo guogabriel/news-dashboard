@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:background="@drawable/widget_ground" android:clipToOutline="true" android:theme="@android:style/Theme.DeviceDefault.DayNight">
+    <LinearLayout android:id="@+id/tabs" android:layout_width="match_parent" android:layout_height="52dp" android:paddingHorizontal="14dp" android:baselineAligned="false" android:visibility="gone">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tab0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:paddingTop="12dp" android:paddingBottom="4dp"
+                android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:text="Top" />
+            <FrameLayout android:id="@+id/mark0" android:layout_width="28dp" android:layout_height="3dp" android:background="@color/mark" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tab1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:paddingTop="12dp" android:paddingBottom="4dp"
+                android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:text="Latest" />
+            <FrameLayout android:id="@+id/mark1" android:layout_width="28dp" android:layout_height="3dp" android:background="@color/mark" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tab2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:paddingTop="12dp" android:paddingBottom="4dp"
+                android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:text="News" />
+            <FrameLayout android:id="@+id/mark2" android:layout_width="28dp" android:layout_height="3dp" android:background="@color/mark" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tab3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:paddingTop="12dp" android:paddingBottom="4dp"
+                android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:text="AI" />
+            <FrameLayout android:id="@+id/mark3" android:layout_width="28dp" android:layout_height="3dp" android:background="@color/mark" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tab4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="6dp" android:paddingTop="12dp" android:paddingBottom="4dp"
+                android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:text="Gaming" />
+            <FrameLayout android:id="@+id/mark4" android:layout_width="28dp" android:layout_height="3dp" android:background="@color/mark" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/lead" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:background="@color/lead" android:paddingHorizontal="20dp" android:paddingVertical="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@+id/lead_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp"
+                android:textColor="#FFB29E" android:textSize="13sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:id="@+id/lead_meta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#D3DEE9" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <TextView android:id="@+id/lead_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:fontFamily="serif" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" android:maxLines="3" android:ellipsize="end"
+            android:text="@string/app_name" />
+        <TextView android:id="@+id/lead_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:textColor="#D3DEE9" android:textSize="14sp" android:maxLines="2" android:ellipsize="end" android:text="@string/widget_about" />
+    </LinearLayout>
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:divider="@null" android:scrollbars="none" />
+</LinearLayout>
