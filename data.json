@@ -1,59 +1,50 @@
 {
- "at": "2026-12-27T22:53:31Z",
+ "at": "2026-12-28T12:13:54Z",
  "items": [
   {
-   "section": "Local",
-   "label": "New",
-   "title": "10 to 20 cm of snow due in Montreal by Tuesday evening",
-   "note": "Rain turns to snow late Monday, heaviest overnight and Tuesday morning. Some areas could get more, and roads and sidewalks could be bad.",
-   "source": "Env. Canada",
-   "url": "https://weather.gc.ca/en/location/index.html?coords=45.529,-73.562",
-   "time": "2026-12-27T20:55:00Z"
-  },
-  {
    "section": "News",
-   "label": "",
-   "title": "Israel kills Hezbollah's military chief near Beirut",
-   "note": "Hezbollah confirmed his death. It's the closest strike to Beirut since the June ceasefire, which it puts at risk.",
-   "source": "ABC News AU",
-   "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
-   "time": "2026-12-27T00:38:00Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "US moves 19 military tanker planes close to Cuba",
-   "note": "They refuel jets in flight, which adds to fears of a US attack. The military won't say why they moved.",
-   "source": "ABC News AU",
-   "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-   "time": "2026-12-27T00:07:02Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "Ebola deaths in Congo pass 7,000",
-   "note": "It's the worst outbreak in Congo's history and still growing. This strain has no approved vaccine or treatment.",
+   "label": "Breaking",
+   "title": "US jets strike a military site in Havana, Cuba",
+   "note": "Trump says it hit Cuba's drone and missile program. Cuba calls it unjustified, with 1 injured. Canada tells its citizens there to shelter.",
    "source": "CBC",
-   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
-   "time": "2026-12-26T13:15:23Z"
+   "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509",
+   "time": "2026-12-28T10:29:35Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "US may double tariffs on Canadian cars on January 1",
+   "note": "Trump threatened 50% on cars, parts and steel. Plants on both sides could stall, but he has signed no order and analysts doubt he will.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854",
+   "time": "2026-12-28T09:00:00Z"
+  },
+  {
+   "section": "Local",
+   "label": "",
+   "title": "10 to 20 cm of snow in Montreal tonight and Tuesday",
+   "note": "It starts as rain this afternoon and turns to heavier snow overnight. The amount could still change. Driving could be difficult.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/canada/montreal/significant-snow-accumulation-expected-to-start-monday-for-parts-of-quebec-9.7475391",
+   "time": "2026-12-27T23:01:48Z"
   },
   {
    "section": "AI",
    "label": "",
-   "title": "Trump to sign a bill keeping AI chips from China",
-   "note": "It would ban sales of the most advanced chips to China, which promises countermeasures. His deadline is January 1.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "time": "2026-12-25T08:54:51Z"
+   "title": "China starts reviewing its first full AI law",
+   "note": "It would set nationwide rules for one of the two biggest AI powers. This is the first reading, so it can still change.",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+   "time": "2026-12-28T09:55:47Z"
   },
   {
-   "section": "Gaming",
+   "section": "AI",
    "label": "",
-   "title": "Minecraft event with four free capes is on",
-   "note": "Snowball Showdown runs on Bedrock until January 2: three team capes, and one for winners or for all 56 challenges.",
-   "source": "Minecraft",
-   "url": "https://www.minecraft.net/en-us/article/snowball-showdown",
-   "time": "2026-12-21"
+   "title": "US limits on AI chips for China start January 1",
+   "note": "Trump won't sign the bill but will let it become law. It bans Nvidia's Blackwell chips for China, which warned it would retaliate.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
+   "time": "2026-12-27T22:36:33Z"
   }
  ]
 }
