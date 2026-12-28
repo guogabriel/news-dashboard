@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#101821);--ink:light-dark(#17202B,#F1F4F8);--soft:light-dark(#5C6773,#9DAAB8);--line:light-dark(#DDE2E8,#2A3642);--lead:light-dark(#17344F,#1F4566);--mark:light-dark(#D9573B,#FFB29E);--news:light-dark(#1F5FA8,#7DB4F2);--local:light-dark(#9A5B00,#F0B45C);--ai:light-dark(#8A3A9B,#D79BE6);--gaming:light-dark(#2B7A48,#7CCB97);--serif:Newsreader,Georgia,serif}
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#101821);--ink:light-dark(#17202B,#F1F4F8);--soft:light-dark(#45505C,#B7C2CE);--faint:light-dark(#69778A,#75879A);--line:light-dark(#DDE2E8,#2A3642);--lead:light-dark(#17344F,#1F4566);--mark:light-dark(#D9573B,#FFB29E);--news:light-dark(#1F5FA8,#7DB4F2);--local:light-dark(#9A5B00,#F0B45C);--ai:light-dark(#8A3A9B,#D79BE6);--gaming:light-dark(#2B7A48,#7CCB97);--serif:Newsreader,Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
@@ -16,7 +16,7 @@ header,main,#breaking>*,#msg{max-width:1240px;margin:auto;padding-inline:max(16p
 header{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding-block:18px 12px}
 h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0}
 h1{font-size:34px;line-height:1.05}
-#when{color:var(--soft);margin:0;flex:1 1 200px}
+#when{color:var(--faint);font-size:14px;margin:0;flex:1 1 200px}
 a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 #breaking{background:var(--lead);color:#fff}
 #breaking>*{display:flex;flex-direction:column;padding-block:clamp(24px,4vw,56px);color:inherit;text-decoration:none}
@@ -30,9 +30,9 @@ section h2{font:700 18px/1.3 "Public Sans",system-ui,sans-serif;color:var(--c);p
 .s{display:block;padding:14px 0;color:inherit;text-decoration:none}.s+.s{border-top:1px solid var(--line)}
 .s h3{font-size:21px;line-height:1.2;margin:0 0 4px;text-wrap:pretty}
 .s p{margin:0 0 4px;font-size:15px;max-width:65ch;color:var(--soft)}
-small{font-size:14px;color:var(--soft)}small b{color:var(--c);margin-right:6px}
+small{font-size:13px;color:var(--faint)}small b{color:var(--c);margin-right:6px}
 a:hover :is(h2,h3){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-#msg{padding-block:24px 56px;color:var(--soft)}
+#msg{padding-block:24px 56px;color:var(--faint)}
 </style></head><body>
 <header><h1>News Dashboard</h1><p id="when"></p></header>
 <div id="breaking"></div><main></main><p id="msg" role="status">Loading stories…</p>
