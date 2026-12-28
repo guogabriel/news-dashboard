@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:53:53Z",
+ "at": "2026-12-28T22:53:28Z",
  "items": [
   {
    "section": "News",
@@ -11,6 +11,15 @@
    "time": "2026-12-28T15:43:24Z"
   },
   {
+   "section": "Local",
+   "label": "New",
+   "title": "Up to 15 cm of snow in Montreal through late Tuesday",
+   "note": "Tuesday's rush hour could be hard, and ice pellets may mix in. Environment Canada says to put off non-essential travel.",
+   "source": "CP24",
+   "url": "https://www.cp24.com/news/canada/2026/12/28/first-major-winter-storm-of-the-season-heading-to-montreal-monday-night/",
+   "time": "2026-12-28T13:59:00Z"
+  },
+  {
    "section": "News",
    "label": "",
    "title": "US may double tariffs on Canadian cars on January 1",
@@ -18,15 +27,6 @@
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854",
    "time": "2026-12-28T09:00:00Z"
-  },
-  {
-   "section": "Local",
-   "label": "",
-   "title": "10 to 20 cm of snow in Montreal tonight and Tuesday",
-   "note": "It starts as rain this afternoon and turns to heavier snow overnight. The amount could still change. Driving could be difficult.",
-   "source": "CBC",
-   "url": "https://www.cbc.ca/news/canada/montreal/significant-snow-accumulation-expected-to-start-monday-for-parts-of-quebec-9.7475391",
-   "time": "2026-12-27T23:01:48Z"
   },
   {
    "section": "AI",
