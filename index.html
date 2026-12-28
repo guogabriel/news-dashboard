@@ -12,32 +12,30 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
-header,main,.big>*,#msg{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header,main,#breaking>*,#msg{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
 header{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding-block:18px 12px}
 h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0}
 h1{font-size:34px;line-height:1.05}
 #when{color:var(--soft);margin:0;flex:1 1 200px}
 a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
-.big>*{display:flex;flex-direction:column;padding-block:clamp(20px,3vw,36px) 4px;color:inherit;text-decoration:none}
-.big h2{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:8px 0 10px;max-width:24ch;text-wrap:balance}
-.big p{font-size:18px;margin:0;max-width:60ch;color:var(--soft)}.big small{order:-1;font-size:15px}.big small b{color:var(--c)}
 #breaking{background:var(--lead);color:#fff}
-#breaking>*{--c:#FFB29E;--soft:#D3DEE9;padding-block:clamp(24px,4vw,56px)}
+#breaking>*{display:flex;flex-direction:column;padding-block:clamp(24px,4vw,56px);color:inherit;text-decoration:none}
 #breaking>*+*{border-top:1px solid #4A6782}
-#breaking h2{font-size:clamp(32px,5.2vw,60px);max-width:20ch}
-main{display:grid;grid-template:auto auto 1fr/repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 40px}
-section{padding-top:28px}section.news{grid-row:span 3}
-section h2{font:700 18px/1.3 "Public Sans",system-ui,sans-serif;color:var(--c);padding-bottom:8px;border-bottom:2px solid}
+#breaking h2{font-size:clamp(32px,5.2vw,60px);line-height:1.05;margin:10px 0 14px;max-width:20ch;text-wrap:balance}
+#breaking p{font-size:18px;margin:0;max-width:60ch;color:#D3DEE9}#breaking small{order:-1;font-size:15px;color:#D3DEE9}#breaking small b{color:#FFB29E}
+main{columns:3 300px;column-gap:40px}
+section{padding-top:20px;break-inside:avoid}
+section h2{font:700 18px/1.3 "Public Sans",system-ui,sans-serif;color:var(--c);padding-bottom:6px;border-bottom:2px solid}
 .ai{--c:var(--ai)}.gaming{--c:var(--gaming)}.news{--c:var(--news)}.local{--c:var(--local)}
-.s{display:block;padding:18px 0;color:inherit;text-decoration:none}.s+.s{border-top:1px solid var(--line)}
-.s h3{font-size:24px;line-height:1.2;margin:0 0 6px;text-wrap:pretty}
-.s p{margin:0 0 8px;max-width:65ch;color:var(--soft)}
-small{font-size:14px;color:var(--soft)}small b{margin-right:6px}
+.s{display:block;padding:14px 0;color:inherit;text-decoration:none}.s+.s{border-top:1px solid var(--line)}
+.s h3{font-size:21px;line-height:1.2;margin:0 0 4px;text-wrap:pretty}
+.s p{margin:0 0 4px;font-size:15px;max-width:65ch;color:var(--soft)}
+small{font-size:14px;color:var(--soft)}small b{color:var(--c);margin-right:6px}
 a:hover :is(h2,h3){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 #msg{padding-block:24px 56px;color:var(--soft)}
 </style></head><body>
 <header><h1>News Dashboard</h1><p id="when"></p></header>
-<div id="breaking" class="big"></div><div id="lead" class="big"></div><main></main><p id="msg" role="status">Loading stories…</p>
+<div id="breaking"></div><main></main><p id="msg" role="status">Loading stories…</p>
 <script>{
 const $ = q => document.querySelector(q), esc = v => String(v ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const day = (d, o) => d.toLocaleDateString("en-CA", o);
@@ -46,8 +44,8 @@ const age = t => {
   return isNaN(d) ? "" : only || h >= 48 ? day(d, { month: "short", day: "numeric" }) : h < 1 ? "just now" : h < 24 ? Math.floor(h) + "h ago" : "yesterday";
 };
 const story = (i, lead) => {
-  const link = /^https:\/\//.test(i.url), t = age(i.time), [word, more] = i.label === "Breaking" ? [i.label, i.section] : [i.section, i.label], h = lead ? "h2" : "h3";
-  return `<${link ? `a href="${esc(i.url)}" target="_blank" rel="noopener"` : "div"} class="${lead ? esc(i.section).toLowerCase() : "s"}"><${h}>${esc(i.title)}</${h}><p>${esc(i.note)}</p><small>${lead ? `<b>${esc(word)}</b> ` : ""}${[lead && more, i.source, t].filter(Boolean).map(esc).join(", ")}</small></${link ? "a" : "div"}>`;
+  const link = /^https:\/\//.test(i.url), t = age(i.time), h = lead ? "h2" : "h3";
+  return `<${link ? `a href="${esc(i.url)}" target="_blank" rel="noopener"` : "div"} class="${lead ? "" : "s"}"><${h}>${esc(i.title)}</${h}><p>${esc(i.note)}</p><small>${i.label ? `<b>${esc(i.label)}</b> ` : ""}${[lead && i.section, i.source, t].filter(Boolean).map(esc).join(", ")}</small></${link ? "a" : "div"}>`;
 };
 let shown = false;
 const load = async () => {
@@ -56,11 +54,9 @@ const load = async () => {
     if (!r.ok) throw r.status;
     const { at, items } = await r.json(), d = new Date(at), old = Date.now() - d > 26 * 36e5;
     $("#when").textContent = `${old ? "Last updated" : "Updated"} ${day(d, { weekday: "long", month: "long", day: "numeric" })}, ${d.toLocaleTimeString("en-CA", { hour: "numeric", minute: "2-digit" })}`;
-    const breaking = items.filter(i => i.label === "Breaking"), fresh = items.filter(i => i.label === "New");
-    const lead = breaking.length || fresh.length ? fresh : items.slice(0, 1), big = [...breaking, ...lead];
+    const breaking = items.filter(i => i.label === "Breaking");
     $("#breaking").innerHTML = breaking.map(i => story(i, true)).join("");
-    $("#lead").innerHTML = lead.map(i => story(i, true)).join("");
-    const topics = ["News", "Local", "AI", "Gaming"], rest = items.filter(i => !big.includes(i)).sort((a, b) => String(b.time).localeCompare(String(a.time)));
+    const topics = ["News", "Local", "AI", "Gaming"], rest = items.filter(i => !breaking.includes(i)).sort((a, b) => String(b.time).localeCompare(String(a.time)));
     $("main").innerHTML = topics.map(s => [s, rest.filter(i => i.section === s)]).filter(([, list]) => list.length)
       .map(([s, list]) => `<section class="${s.toLowerCase()}"><h2>${s}</h2>${list.map(i => story(i)).join("")}</section>`).join("");
     const quiet = topics.filter(s => s !== "Local" && !items.some(i => i.section === s));
