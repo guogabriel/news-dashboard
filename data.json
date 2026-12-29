@@ -1,23 +1,32 @@
 {
- "at": "2026-12-29T16:53:33Z",
+ "at": "2026-12-29T22:53:46Z",
  "items": [
   {
    "section": "News",
    "label": "Breaking",
-   "title": "Trump threatens more strikes as Cuba refuses to yield",
-   "note": "Cuba cut ties with the US after Monday's strikes on Havana. The UN Security Council meets on it today, and the conflict could still grow.",
+   "title": "US strikes on Cuba broke the law, UN chief says",
+   "note": "China, Russia and France condemned them too, but the UN Security Council took no action. Cuba says its army is on full combat alert.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-   "time": "2026-12-29"
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+   "time": "2026-12-29T19:15:05Z"
   },
   {
    "section": "Local",
    "label": "New",
-   "title": "REM is running again after Montreal's snowstorm",
-   "note": "Snow should stop by late afternoon, but some flights are delayed or cancelled. About 2,000 Montreal homes had no power at 11 AM.",
-   "source": "CP24",
-   "url": "https://www.cp24.com/news/canada/2026/12/29/more-than-100000-quebec-households-without-power-rem-service-disrupted-during-winter-storm/",
-   "time": "2026-12-29T16:09:00Z"
+   "title": "REM is back, but Quebec's snowstorm still shuts roads",
+   "note": "Quebec says to avoid driving in hit areas, with bad roads until Wednesday morning. Highway 20 is closed east of Lévis.",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
+   "time": "2026-12-29T21:29:20Z"
+  },
+  {
+   "section": "AI",
+   "label": "New",
+   "title": "Hackers stole code from two Google Gemini AI models",
+   "note": "Google says no user data was touched. It didn't say if the models themselves were taken, which could help attackers plan hacks.",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "time": "2026-12-29T17:37:06Z"
   },
   {
    "section": "News",
