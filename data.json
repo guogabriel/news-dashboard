@@ -1,29 +1,29 @@
 {
- "at": "2026-12-28T22:53:28Z",
+ "at": "2026-12-29T12:13:48Z",
  "items": [
   {
    "section": "News",
    "label": "Breaking",
-   "title": "Cuba cuts ties with the US after strikes on Havana",
-   "note": "Trump says the US \"may go all the way\". Canada says avoid non-essential travel to Cuba, and tells its citizens there to shelter.",
-   "source": "CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/28/canada-is-deeply-concerned-carney-responds-after-us-military-strikes-on-cuba-live-updates-here/",
-   "time": "2026-12-28T15:43:24Z"
+   "title": "Trump threatens more strikes as Cuba refuses to yield",
+   "note": "Cuba cut ties with the US after Monday's strikes on Havana. The UN Security Council meets on it today, and the conflict could still grow.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+   "time": "2026-12-29"
   },
   {
    "section": "Local",
-   "label": "New",
-   "title": "Up to 15 cm of snow in Montreal through late Tuesday",
-   "note": "Tuesday's rush hour could be hard, and ice pellets may mix in. Environment Canada says to put off non-essential travel.",
-   "source": "CP24",
-   "url": "https://www.cp24.com/news/canada/2026/12/28/first-major-winter-storm-of-the-season-heading-to-montreal-monday-night/",
-   "time": "2026-12-28T13:59:00Z"
+   "label": "Breaking",
+   "title": "Snowstorm disrupts the REM and cuts power in Quebec",
+   "note": "REM service was partly down around 7 AM. Over 100,000 homes in Quebec have no power, and up to 15 cm of snow is due in Montreal by tonight.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/montreal/article/more-than-70000-quebec-households-without-power-rem-shut-down-during-winter-storm/",
+   "time": "2026-12-29T12:05:18Z"
   },
   {
    "section": "News",
    "label": "",
    "title": "US may double tariffs on Canadian cars on January 1",
-   "note": "Trump threatened 50% on cars, parts and steel. Plants on both sides could stall, but he has signed no order and analysts doubt he will.",
+   "note": "Trump threatened 50% on cars, parts and steel. Plants on both sides could stall, but reports still show no signed order.",
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854",
    "time": "2026-12-28T09:00:00Z"
@@ -31,17 +31,17 @@
   {
    "section": "AI",
    "label": "",
-   "title": "China starts reviewing its first full AI law",
-   "note": "It would set nationwide rules for one of the two biggest AI powers. This is the first reading, so it can still change.",
-   "source": "SCMP",
-   "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
-   "time": "2026-12-28T09:55:47Z"
+   "title": "Anthropic pulls hidden PC check from Claude Desktop",
+   "note": "An engineer there says it was a test to catch resellers and didn't read chats. Users weren't told. Update the app to remove it.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "time": "2026-12-28T09:24:43Z"
   },
   {
    "section": "AI",
    "label": "",
    "title": "US limits on AI chips for China start January 1",
-   "note": "Trump won't sign the bill but will let it become law. It bans Nvidia's Blackwell chips for China, which warned it would retaliate.",
+   "note": "Trump is letting the bill become law unsigned. It bans Nvidia's Blackwell chips for China, which warned it would retaliate.",
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
    "time": "2026-12-27T22:36:33Z"
