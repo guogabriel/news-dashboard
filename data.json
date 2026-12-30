@@ -1,27 +1,36 @@
 {
- "at": "2026-12-29T22:53:46Z",
+ "at": "2026-12-30T12:14:31Z",
  "items": [
   {
    "section": "News",
    "label": "Breaking",
-   "title": "US strikes on Cuba broke the law, UN chief says",
-   "note": "China, Russia and France condemned them too, but the UN Security Council took no action. Cuba says its army is on full combat alert.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
-   "time": "2026-12-29T19:15:05Z"
+   "title": "Trump vows a 'free Cuba' a day after US strikes",
+   "note": "He says Rubio is giving Havana US terms, but not what they are. Cuba's UN envoy says there are no talks. Canada wants no more strikes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "time": "2026-12-30T03:07:34Z"
   },
   {
-   "section": "Local",
-   "label": "New",
-   "title": "REM is back, but Quebec's snowstorm still shuts roads",
-   "note": "Quebec says to avoid driving in hit areas, with bad roads until Wednesday morning. Highway 20 is closed east of Lévis.",
+   "section": "News",
+   "label": "",
+   "title": "Russia and Ukraine trade strikes hours before truce",
+   "note": "A 48-hour truce is due at 4 p.m. Montreal time, plus a swap of 700 prisoners each. Kyiv and nine other regions had power cuts.",
    "source": "CBC",
-   "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
-   "time": "2026-12-29T21:29:20Z"
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
+   "time": "2026-12-30T11:16:06Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "US may double tariffs on Canadian cars on January 1",
+   "note": "A 50% rate could make building cars in Ontario too expensive. Trump hasn't signed the order yet, and talks go on.",
+   "source": "CP24",
+   "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
+   "time": "2026-12-30T02:38:12Z"
   },
   {
    "section": "AI",
-   "label": "New",
+   "label": "",
    "title": "Hackers stole code from two Google Gemini AI models",
    "note": "Google says no user data was touched. It didn't say if the models themselves were taken, which could help attackers plan hacks.",
    "source": "CyberScoop",
@@ -29,19 +38,10 @@
    "time": "2026-12-29T17:37:06Z"
   },
   {
-   "section": "News",
-   "label": "",
-   "title": "US may double tariffs on Canadian cars on January 1",
-   "note": "Trump threatened 50% on cars, parts and steel. Plants on both sides could stall, but reports still show no signed order.",
-   "source": "CBC",
-   "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854",
-   "time": "2026-12-28T09:00:00Z"
-  },
-  {
    "section": "AI",
    "label": "",
-   "title": "Anthropic pulls hidden PC check from Claude Desktop",
-   "note": "An engineer there says it was a test to catch resellers and didn't read chats. Users weren't told. Update the app to remove it.",
+   "title": "Anthropic engineer sorry for hidden Claude PC check",
+   "note": "Anthropic says it hit under 10% of personal desktop accounts and read no chats. It's deleting the data. Update the app to remove it.",
    "source": "TNW",
    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
    "time": "2026-12-28T09:24:43Z"
@@ -50,7 +50,7 @@
    "section": "AI",
    "label": "",
    "title": "US limits on AI chips for China start January 1",
-   "note": "Trump is letting the bill become law unsigned. It bans Nvidia's Blackwell chips for China, which warned it would retaliate.",
+   "note": "The new law bans selling Nvidia's Blackwell chips to China, which says it will hit back. That could slow Chinese AI.",
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
    "time": "2026-12-27T22:36:33Z"
