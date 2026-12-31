@@ -1,27 +1,63 @@
 {
- "at": "2026-12-31T03:36:19Z",
+ "at": "2026-12-31T12:14:29Z",
  "items": [
   {
    "section": "News",
-   "label": "Breaking",
-   "title": "Trump vows a 'free Cuba' a day after US strikes",
-   "note": "He says Rubio is giving Havana US terms, but not what they are. Cuba's UN envoy says there are no talks. Canada wants no more strikes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "time": "2026-12-30T03:07:34Z"
+   "label": "",
+   "title": "Trump weighs new strikes on Iran",
+   "note": "He met his top security team on Wednesday, US officials told CNN. No decision is known yet. Iran says it is ready for war.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+   "time": "2026-12-31T00:00:00Z"
   },
   {
    "section": "News",
-   "label": "New",
+   "label": "",
+   "title": "US bans the sale of Chinese cars until at least 2042",
+   "note": "It covers Chinese-linked car technology too. High tariffs already kept most of these cars out. Beijing says it will protect its interests.",
+   "source": "HKFP",
+   "url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
+   "time": "2026-12-31T08:44:35Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "Avalanche kills at least 65 in a Kashmir village",
+   "note": "The region has its heaviest snow in decades. Bad weather slows the rescue, and thousands of tourists have been stranded.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+   "time": "2026-12-31T07:46:48Z"
+  },
+  {
+   "section": "News",
+   "label": "",
    "title": "Russia and Ukraine begin a 48-hour New Year truce",
-   "note": "It follows deadly strikes on both sides. Each side freed 350 prisoners today, with more due Thursday. Many Ukrainians doubt peace will last.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-   "time": "2026-12-30T21:47:00Z"
+   "note": "A second big prisoner swap is due today. There is still no deal on the main issues, but new talks are planned for January.",
+   "source": "AP via WDIV",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+   "time": "2026-12-31T07:45:02Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "CIA found Cuban-made drones couldn't reach the US",
+   "note": "Officials told CBS this. It undercuts the threat Trump gave as the reason for Monday's strikes on Havana.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "time": "2026-12-31T03:35:30Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "US may double tariffs on Canadian cars tomorrow",
+   "note": "A 50% rate could make building cars in Ontario too expensive. Trump hasn't signed the order yet, and talks go on.",
+   "source": "CP24",
+   "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
+   "time": "2026-12-30T02:38:12Z"
   },
   {
    "section": "Local",
-   "label": "New",
+   "label": "",
    "title": "Montreal starts clearing snow on January 2",
    "note": "Crews start after New Year's to spare holiday parking. Expect parking bans street by street, so read the signs before you leave a car.",
    "source": "CTV News",
@@ -29,8 +65,26 @@
    "time": "2026-12-30T20:55:00Z"
   },
   {
+   "section": "Local",
+   "label": "",
+   "title": "Metro runs about 2 hours later tonight",
+   "note": "Last trains leave the ends of the Green and Orange lines around 2:30 AM, Yellow at 3 AM. The Blue line keeps its usual hours.",
+   "source": "MTL Blog",
+   "url": "https://www.mtlblog.com/montreal-metro-new-years-eve",
+   "time": "2026-12-24T14:30:02Z"
+  },
+  {
    "section": "AI",
-   "label": "New",
+   "label": "",
+   "title": "Anthropic puts security ahead of faster AI models",
+   "note": "Its CEO says a lead is pointless if models can be stolen. Hackers took code for two Google Gemini models last week.",
+   "source": "Anadolu",
+   "url": "https://www.aa.com.tr/en/world/anthropic-to-ramp-up-cybersecurity-investments-even-at-cost-of-slower-ai-development/4176488",
+   "time": "2026-12-31"
+  },
+  {
+   "section": "AI",
+   "label": "",
    "title": "Musk's SpaceX secretly trained Grok on Claude: NYT",
    "note": "The New York Times says Anthropic complained and access was cut. Musk says he cut it himself, and that the data used was tiny.",
    "source": "TNW",
@@ -38,40 +92,22 @@
    "time": "2026-12-30T16:47:37Z"
   },
   {
-   "section": "News",
-   "label": "",
-   "title": "US may double tariffs on Canadian cars on January 1",
-   "note": "A 50% rate could make building cars in Ontario too expensive. Trump hasn't signed the order yet, and talks go on.",
-   "source": "CP24",
-   "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
-   "time": "2026-12-30T02:38:12Z"
-  },
-  {
    "section": "AI",
    "label": "",
-   "title": "Hackers stole code from two Google Gemini AI models",
-   "note": "Google says no user data was touched. It didn't say if the models themselves were taken, which could help attackers plan hacks.",
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
-   "time": "2026-12-29T17:37:06Z"
-  },
-  {
-   "section": "AI",
-   "label": "",
-   "title": "Anthropic engineer sorry for hidden Claude PC check",
-   "note": "Anthropic says it hit under 10% of personal desktop accounts and read no chats. It's deleting the data. Update the app to remove it.",
-   "source": "TNW",
-   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
-   "time": "2026-12-28T09:24:43Z"
-  },
-  {
-   "section": "AI",
-   "label": "",
-   "title": "US limits on AI chips for China start January 1",
+   "title": "US limits on AI chips for China start tomorrow",
    "note": "The new law bans selling Nvidia's Blackwell chips to China, which says it will hit back. That could slow Chinese AI.",
    "source": "CBC",
    "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
    "time": "2026-12-27T22:36:33Z"
+  },
+  {
+   "section": "Astronomy",
+   "label": "",
+   "title": "Small chance of northern lights at midnight tonight",
+   "note": "Best odds are 10 PM to 1 AM, low in the north, from a dark place with clear sky. The solar storm is expected to be weak.",
+   "source": "EarthSky",
+   "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
+   "time": "2026-12-31"
   },
   {
    "section": "Astronomy",
