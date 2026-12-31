@@ -1,6 +1,24 @@
 {
- "at": "2026-12-31T12:14:29Z",
+ "at": "2026-12-31T22:53:48Z",
  "items": [
+  {
+   "section": "News",
+   "label": "New",
+   "title": "Trump raises tariff on Canadian cars to 35%",
+   "note": "It was 25%, and he had threatened 50%. It covers auto parts too, and puts Ontario's car plants at risk. No exact start date yet.",
+   "source": "BNN",
+   "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/",
+   "time": "2026-12-31T20:26:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "New",
+   "title": "Musk's SpaceX launches Grok 5 in beta",
+   "note": "A big jump from Grok 4.7. Tester Artificial Analysis ranks it 4th, behind Claude and GPT models. Only Ultra subscribers and testers get it.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+   "time": "2026-12-31"
+  },
   {
    "section": "News",
    "label": "",
@@ -45,15 +63,6 @@
    "source": "CBS News",
    "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
    "time": "2026-12-31T03:35:30Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "US may double tariffs on Canadian cars tomorrow",
-   "note": "A 50% rate could make building cars in Ontario too expensive. Trump hasn't signed the order yet, and talks go on.",
-   "source": "CP24",
-   "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
-   "time": "2026-12-30T02:38:12Z"
   },
   {
    "section": "Local",
