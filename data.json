@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T22:53:46Z",
+ "at": "2026-12-31T03:36:19Z",
  "items": [
   {
    "section": "News",
@@ -18,6 +18,24 @@
    "source": "Euronews",
    "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
    "time": "2026-12-30T21:47:00Z"
+  },
+  {
+   "section": "Local",
+   "label": "New",
+   "title": "Montreal starts clearing snow on January 2",
+   "note": "Crews start after New Year's to spare holiday parking. Expect parking bans street by street, so read the signs before you leave a car.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/montreal/article/montreal-to-launch-major-snow-removal-operations-after-new-years/",
+   "time": "2026-12-30T20:55:00Z"
+  },
+  {
+   "section": "AI",
+   "label": "New",
+   "title": "Musk's SpaceX secretly trained Grok on Claude: NYT",
+   "note": "The New York Times says Anthropic complained and access was cut. Musk says he cut it himself, and that the data used was tiny.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+   "time": "2026-12-30T16:47:37Z"
   },
   {
    "section": "News",
