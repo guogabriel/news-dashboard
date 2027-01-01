@@ -1,74 +1,47 @@
 {
- "at": "2026-12-31T22:53:48Z",
+ "at": "2027-01-01T12:14:35Z",
  "items": [
   {
    "section": "News",
-   "label": "New",
-   "title": "Trump raises tariff on Canadian cars to 35%",
-   "note": "It was 25%, and he had threatened 50%. It covers auto parts too, and puts Ontario's car plants at risk. No exact start date yet.",
-   "source": "BNN",
-   "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/",
-   "time": "2026-12-31T20:26:00Z"
-  },
-  {
-   "section": "AI",
-   "label": "New",
-   "title": "Musk's SpaceX launches Grok 5 in beta",
-   "note": "A big jump from Grok 4.7. Tester Artificial Analysis ranks it 4th, behind Claude and GPT models. Only Ultra subscribers and testers get it.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-   "time": "2026-12-31"
-  },
-  {
-   "section": "News",
    "label": "",
-   "title": "Trump weighs new strikes on Iran",
-   "note": "He met his top security team on Wednesday, US officials told CNN. No decision is known yet. Iran says it is ready for war.",
+   "title": "Canada vows to answer Trump's 35% car tariff",
+   "note": "The US rate rises from 25% within about a week. Carney calls it unjustified and says it would hurt 125,000 Canadian auto workers.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
-   "time": "2026-12-31T00:00:00Z"
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "time": "2027-01-01T00:17:15Z"
   },
   {
    "section": "News",
    "label": "",
-   "title": "US bans the sale of Chinese cars until at least 2042",
-   "note": "It covers Chinese-linked car technology too. High tariffs already kept most of these cars out. Beijing says it will protect its interests.",
-   "source": "HKFP",
-   "url": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
-   "time": "2026-12-31T08:44:35Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "Avalanche kills at least 65 in a Kashmir village",
-   "note": "The region has its heaviest snow in decades. Bad weather slows the rescue, and thousands of tourists have been stranded.",
+   "title": "Six civilians killed during New Year truce in Ukraine",
+   "note": "Ukraine blames Russia, and each side accuses the other of breaches. Most cities still got a break. The next truce starts January 5.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
-   "time": "2026-12-31T07:46:48Z"
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+   "time": "2027-01-01T10:43:59Z"
   },
   {
    "section": "News",
    "label": "",
-   "title": "Russia and Ukraine begin a 48-hour New Year truce",
-   "note": "A second big prisoner swap is due today. There is still no deal on the main issues, but new talks are planned for January.",
-   "source": "AP via WDIV",
-   "url": "https://www.clickondetroit.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-   "time": "2026-12-31T07:45:02Z"
+   "title": "Kashmir avalanche: over 40 dead, dozens missing",
+   "note": "Rescuers have opened a route to the buried village, but bad weather grounds helicopters. A minister put the toll at 65.",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cw0778394981o",
+   "time": "2027-01-01T01:43:18Z"
   },
   {
    "section": "News",
    "label": "",
-   "title": "CIA found Cuban-made drones couldn't reach the US",
-   "note": "Officials told CBS this. It undercuts the threat Trump gave as the reason for Monday's strikes on Havana.",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
-   "time": "2026-12-31T03:35:30Z"
+   "title": "Trump says he hasn't decided on new Iran strikes",
+   "note": "US officials say a new campaign could come within days. Iran threatens a broader response than before, and oil prices jumped.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+   "time": "2026-12-31T17:55:07Z"
   },
   {
    "section": "Local",
    "label": "",
-   "title": "Montreal starts clearing snow on January 2",
-   "note": "Crews start after New Year's to spare holiday parking. Expect parking bans street by street, so read the signs before you leave a car.",
+   "title": "Montreal starts clearing snow tomorrow",
+   "note": "Crews waited until after New Year's to spare holiday parking. Expect parking bans street by street, so read the signs.",
    "source": "CTV News",
    "url": "https://www.ctvnews.ca/montreal/article/montreal-to-launch-major-snow-removal-operations-after-new-years/",
    "time": "2026-12-30T20:55:00Z"
@@ -76,47 +49,38 @@
   {
    "section": "Local",
    "label": "",
-   "title": "Metro runs about 2 hours later tonight",
-   "note": "Last trains leave the ends of the Green and Orange lines around 2:30 AM, Yellow at 3 AM. The Blue line keeps its usual hours.",
-   "source": "MTL Blog",
-   "url": "https://www.mtlblog.com/montreal-metro-new-years-eve",
-   "time": "2026-12-24T14:30:02Z"
+   "title": "What costs more in Montreal in 2027",
+   "note": "Property tax rises 6.5% on average. Electric car owners now pay a $125 fee, and subsidized daycare goes up to $9.95 a day.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/montreal/article/montreal-prices-are-going-up-in-2027-heres-whats-getting-more-expensive/",
+   "time": "2026-12-30T20:08:00Z"
   },
   {
    "section": "AI",
    "label": "",
-   "title": "Anthropic puts security ahead of faster AI models",
-   "note": "Its CEO says a lead is pointless if models can be stolen. Hackers took code for two Google Gemini models last week.",
-   "source": "Anadolu",
-   "url": "https://www.aa.com.tr/en/world/anthropic-to-ramp-up-cybersecurity-investments-even-at-cost-of-slower-ai-development/4176488",
+   "title": "US ban on top AI chips for China starts today",
+   "note": "It blocks Nvidia's Blackwell chips, which could slow Chinese AI. Beijing may hit back by limiting rare earths, Reuters reports.",
+   "source": "BigGo",
+   "url": "https://finance.biggo.com/news/8d487a17-5a09-407f-8e64-d6fada628d66",
+   "time": "2026-12-31T22:25:26Z"
+  },
+  {
+   "section": "AI",
+   "label": "",
+   "title": "Musk's SpaceX launches Grok 5 in beta",
+   "note": "A big jump from Grok 4.7. Tester Artificial Analysis ranks it behind Claude and GPT models. Only Ultra subscribers and testers get it.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
    "time": "2026-12-31"
-  },
-  {
-   "section": "AI",
-   "label": "",
-   "title": "Musk's SpaceX secretly trained Grok on Claude: NYT",
-   "note": "The New York Times says Anthropic complained and access was cut. Musk says he cut it himself, and that the data used was tiny.",
-   "source": "TNW",
-   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
-   "time": "2026-12-30T16:47:37Z"
-  },
-  {
-   "section": "AI",
-   "label": "",
-   "title": "US limits on AI chips for China start tomorrow",
-   "note": "The new law bans selling Nvidia's Blackwell chips to China, which says it will hit back. That could slow Chinese AI.",
-   "source": "CBC",
-   "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
-   "time": "2026-12-27T22:36:33Z"
   },
   {
    "section": "Astronomy",
    "label": "",
-   "title": "Small chance of northern lights at midnight tonight",
-   "note": "Best odds are 10 PM to 1 AM, low in the north, from a dark place with clear sky. The solar storm is expected to be weak.",
+   "title": "Venus shines near the moon Sunday before sunrise",
+   "note": "Look southeast around 6 AM on January 3. Orange Mars and bright Jupiter are up too, in the west. No telescope needed.",
    "source": "EarthSky",
-   "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
-   "time": "2026-12-31"
+   "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
+   "time": "2026-12-31T13:00:00Z"
   },
   {
    "section": "Astronomy",
@@ -126,15 +90,6 @@
    "source": "EarthSky",
    "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
    "time": "2026-12-29T12:35:00Z"
-  },
-  {
-   "section": "Astronomy",
-   "label": "",
-   "title": "Venus shines near the moon Sunday before sunrise",
-   "note": "Look southeast around 6 AM on January 3. Orange Mars and bright Jupiter are up too, in the southwest. No telescope needed.",
-   "source": "EarthSky",
-   "url": "https://earthsky.org/tonight/best-stargazing-of-2027-top-events/",
-   "time": "2026-12-26"
   }
  ]
 }
