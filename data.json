@@ -1,6 +1,15 @@
 {
- "at": "2027-01-01T12:14:35Z",
+ "at": "2027-01-01T16:53:47Z",
  "items": [
+  {
+   "section": "News",
+   "label": "New",
+   "title": "Iran says 4 tankers hit mines in the Strait of Hormuz",
+   "note": "Much of the world's oil passes there. Trump says no US strikes are imminent, and Iran hosts six-nation talks on Sunday.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+   "time": "2027-01-01T00:00:00Z"
+  },
   {
    "section": "News",
    "label": "",
@@ -27,15 +36,6 @@
    "source": "BBC",
    "url": "https://www.bbc.com/news/articles/cw0778394981o",
    "time": "2027-01-01T01:43:18Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "Trump says he hasn't decided on new Iran strikes",
-   "note": "US officials say a new campaign could come within days. Iran threatens a broader response than before, and oil prices jumped.",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
-   "time": "2026-12-31T17:55:07Z"
   },
   {
    "section": "Local",
