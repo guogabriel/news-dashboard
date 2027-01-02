@@ -1,95 +1,86 @@
 {
- "at": "2027-01-01T22:53:57Z",
+ "at": "2027-01-02T12:14:31Z",
  "items": [
   {
    "section": "News",
-   "label": "New",
-   "title": "UK pulls embassy staff from Iran amid strike fears",
-   "note": "A sign war could flare up again. Iran says 4 tankers hit mines in Hormuz, a key oil route, and hosts regional talks on Sunday.",
+   "label": "Breaking",
+   "title": "US and Israel launch major new strikes on Iran",
+   "note": "The war is back on. Iran says 97 are dead and is hitting US bases and Gulf states. Flights are disrupted and oil may jump.",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-   "time": "2027-01-01"
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+   "time": "2027-01-02"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "Kashmir avalanches: death toll rises to 72",
+   "note": "Rescuers are still digging through deep snow for the missing. One buried village couldn't call for help for four days.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+   "time": "2027-01-02T09:53:33Z"
+  },
+  {
+   "section": "News",
+   "label": "",
+   "title": "US may be preparing a second round of Cuba strikes",
+   "note": "The Wall Street Journal says weapons are moving into place, days after the US hit Havana. Trump hasn't ordered an attack.",
+   "source": "Reuters",
+   "url": "https://www.deccanherald.com/world/us/us-prepares-for-possible-second-round-of-strikes-in-cuba-4275019",
+   "time": "2027-01-01T23:42:58Z"
   },
   {
    "section": "News",
    "label": "",
    "title": "Canada vows to answer Trump's 35% car tariff",
-   "note": "The US rate rises from 25% within about a week. Carney calls it unjustified and says it would hurt 125,000 Canadian auto workers.",
+   "note": "The US rate rises from 25% within about a week. Carney says it breaks the trade deal, and Canadian auto jobs are at risk.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
    "time": "2027-01-01T00:17:15Z"
   },
   {
-   "section": "News",
-   "label": "",
-   "title": "Six civilians killed during New Year truce in Ukraine",
-   "note": "Ukraine blames Russia, and each side accuses the other of breaches. Most cities still got a break. The next truce starts January 5.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
-   "time": "2027-01-01T10:43:59Z"
-  },
-  {
-   "section": "News",
-   "label": "",
-   "title": "Kashmir avalanche: over 40 dead, dozens missing",
-   "note": "Rescuers have opened a route to the buried village, but bad weather grounds helicopters. A minister put the toll at 65.",
-   "source": "BBC",
-   "url": "https://www.bbc.com/news/articles/cw0778394981o",
-   "time": "2027-01-01T01:43:18Z"
-  },
-  {
    "section": "Local",
    "label": "",
-   "title": "Montreal starts clearing snow tomorrow",
-   "note": "Crews waited until after New Year's to spare holiday parking. Expect parking bans street by street, so read the signs.",
+   "title": "Montreal's big snow clearing starts today",
+   "note": "It covers every borough, so read the parking signs before you leave a car. The city has 8,223 spots for overnight parking.",
    "source": "CTV News",
    "url": "https://www.ctvnews.ca/montreal/article/montreal-to-launch-major-snow-removal-operations-after-new-years/",
    "time": "2026-12-30T20:55:00Z"
   },
   {
-   "section": "Local",
+   "section": "AI",
    "label": "",
-   "title": "What costs more in Montreal in 2027",
-   "note": "Property tax rises 6.5% on average. Electric car owners now pay a $125 fee, and subsidized daycare goes up to $9.95 a day.",
-   "source": "CTV News",
-   "url": "https://www.ctvnews.ca/montreal/article/montreal-prices-are-going-up-in-2027-heres-whats-getting-more-expensive/",
-   "time": "2026-12-30T20:08:00Z"
+   "title": "China drafts a law to shut down dangerous AI",
+   "note": "Beijing could order risky models destroyed and hold companies responsible if an AI escapes control. It is only a proposal so far.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/chinas-draft-ai-law-would-let-beijing-order-dangerous-models-destroyed-2000859421",
+   "time": "2027-01-02T01:08:49Z"
   },
   {
    "section": "AI",
    "label": "",
-   "title": "US ban on top AI chips for China starts today",
-   "note": "It blocks Nvidia's Blackwell chips, which could slow Chinese AI. Beijing may hit back by limiting rare earths, Reuters reports.",
-   "source": "BigGo",
-   "url": "https://finance.biggo.com/news/8d487a17-5a09-407f-8e64-d6fada628d66",
-   "time": "2026-12-31T22:25:26Z"
-  },
-  {
-   "section": "AI",
-   "label": "",
-   "title": "Musk's SpaceX launches Grok 5 in beta",
-   "note": "A big jump from Grok 4.7. Tester Artificial Analysis ranks it behind Claude and GPT models. Only Ultra subscribers and testers get it.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-   "time": "2026-12-31"
+   "title": "AI found weak spots in encryption the web relies on",
+   "note": "US agencies named P-256, used by most secure sites, and want it replaced fast. They see no immediate, widespread threat.",
+   "source": "Tom's HW",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "time": "2026-12-31T19:52:04Z"
   },
   {
    "section": "Astronomy",
    "label": "",
    "title": "Venus shines near the moon Sunday before sunrise",
-   "note": "Look southeast around 6 AM on January 3. Orange Mars and bright Jupiter are up too, in the west. No telescope needed.",
+   "note": "Look east to southeast around 6 AM on January 3. Orange Mars and bright Jupiter are up too, in the west. Clear sky forecast.",
    "source": "EarthSky",
    "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
-   "time": "2026-12-31T13:00:00Z"
+   "time": "2027-01-01T09:00:00Z"
   },
   {
    "section": "Astronomy",
    "label": "",
-   "title": "Meteor shower peaks Sunday night, January 3",
-   "note": "Look northeast from about 2 AM until dawn on Monday, away from city lights. The thin moon won't get in the way.",
+   "title": "Meteor shower: watch early Monday, January 4",
+   "note": "Look northeast from about 2 AM until dawn, away from city lights. The peak is Sunday evening, so you may catch only the tail end.",
    "source": "EarthSky",
    "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
-   "time": "2026-12-29T12:35:00Z"
+   "time": "2026-12-29T12:35:18Z"
   }
  ]
 }
